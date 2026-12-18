@@ -294,3 +294,7 @@ docs/acceptance/raw/
 
 # Customer bug reports dropped for the tech lead; never committed.
 /bugs-inbox/
+
+# Рабочие данные локальной установки KompasMCP на этой машине (логи, журнал, контрольные копии,
+# песочница). Локальный конфиг config/*.local.json исключён правилом выше.
+/work/
